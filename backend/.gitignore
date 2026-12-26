@@ -1,0 +1,4 @@
+# Local environment settings (see .env.example)
+.env
+.env.*
+!.env.example
